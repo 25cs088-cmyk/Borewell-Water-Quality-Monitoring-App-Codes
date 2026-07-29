@@ -1,0 +1,141 @@
+<resources>
+    <string name="app_name">Borewell Sentinel</string>
+
+    <!-- Dashboard Strings -->
+    <string name="system_online">● SYSTEM ONLINE</string>
+    <string name="water_quality_summary">Water Quality Summary</string>
+    <string name="site_info_placeholder">Site: Primary Agricultural Borewell #04</string>
+    <string name="safe_status">SAFE</string>
+    <string name="low_risk">LOW RISK</string>
+    <string name="high_risk">HIGH RISK</string>
+    <string name="who_compliant">WHO COMPLIANT</string>
+    <string name="ph_label">POTENTIAL OF HYDROGEN (PH)</string>
+    <string name="ph_optimal">OPTIMAL</string>
+    <string name="ph_limit">WHO Limit: 6.5 - 8.5</string>
+    <string name="stable_range">Stable Range</string>
+    <string name="turbidity_label">TURBIDITY</string>
+    <string name="turbidity_limit">WHO Limit: 5.0</string>
+    <string name="tds_label">TDS</string>
+    <string name="tds_limit">WHO Limit: 1000</string>
+    <string name="orp_label">ORP</string>
+    <string name="orp_limit">WHO Limit: >200mV</string>
+    <string name="temperature_label">TEMPERATURE</string>
+    <string name="temperature_limit">Limit: 40°C</string>
+    <string name="heavy_metals_analysis">HEAVY METALS TRACE ANALYSIS</string>
+    <string name="lead_label">LEAD (PB)</string>
+    <string name="arsenic_label">ARSENIC (AS)</string>
+    <string name="mercury_label">MERCURY (HG)</string>
+    <string name="copper_label">COPPER (CU)</string>
+    <string name="iron_label">IRON (FE)</string>
+    <string name="pass_status">PASS</string>
+    <string name="fail_status">FAIL</string>
+    <string name="operator_info">Operator: %1$s</string>
+    <string name="ntu_unit">%1$s NTU</string>
+    <string name="mgl_unit">%1$s mg/L</string>
+    <string name="mv_unit">%1$s mV</string>
+    <string name="temp_unit">%1$s°C</string>
+
+    <!-- Auth Strings -->
+    <string name="brand_name">BOREWELL SENTINEL</string>
+    <string name="system_authentication">System Authentication</string>
+    <string name="auth_subtitle">Enter secure credentials to access monitoring.</string>
+    <string name="sign_in">Sign In</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="terminal_identity">TERMINAL IDENTITY</string>
+    <string name="email_username_hint">Email or Username</string>
+    <string name="security_key">SECURITY KEY</string>
+    <string name="password_hint">••••••••</string>
+    <string name="access_system">ACCESS SYSTEM</string>
+    <string name="auth_footer">Authorized access only.</string>
+    <string name="captcha_label">CAPTCHA VERIFICATION</string>
+    <string name="captcha_hint">Enter characters above</string>
+    <string name="refresh_captcha">Refresh Captcha</string>
+
+    <!-- Alerts Strings -->
+    <string name="alerts_subtitle">Real-time system telemetry &amp; critical logs</string>
+    <string name="critical_contamination">Critical Contamination Detected</string>
+    <string name="tds_prefix">TDS: </string>
+    <string name="motor_cut_off">MOTOR CUT OFF</string>
+    <string name="operational">OPERATIONAL</string>
+    <string name="recalibration_complete">System Recalibration Complete</string>
+    <string name="view_history">View Full Alert History</string>
+    <string name="real_time_analysis">Real-time Parameter Analysis</string>
+    <string name="critical_event_logs">CRITICAL EVENT LOGS</string>
+    <string name="no_alerts_detected">No critical alerts detected.</string>
+
+    <!-- Alert Message Strings -->
+    <string name="alert_title_critical">CRITICAL: Unsafe Water!</string>
+    <string name="alert_title_warning">Warning: Water Quality Issue</string>
+    <string name="alert_message_template">Safety Score: %1$d/100. %2$s</string>
+    <string name="recommendation_safe">Water is safe for consumption. No issues detected.</string>
+    <string name="recommendation_marginal">Water is generally safe, but minor issues detected: %1$s. Consider basic filtration.</string>
+    <string name="recommendation_unsafe">Water quality is marginal. Detected issues: %1$s. Boiling and advanced filtration (RO) highly recommended.</string>
+    <string name="recommendation_critical">CRITICAL: Water is unsafe for consumption. Multiple hazards detected: %1$s. Seek alternative water source immediately.</string>
+
+    <!-- Profile Strings -->
+    <string name="operator_id">SYSTEM OPERATOR ID: %1$s</string>
+    <string name="identity_details">IDENTITY DETAILS</string>
+    <string name="username_label">Username</string>
+    <string name="email_label">Email Address</string>
+    <string name="primary_contact_label">Primary Contact</string>
+    <string name="alternate_contact_label">Alternate Contact</string>
+    <string name="location_label">Borewell Location</string>
+    <string name="borewell_type_label">Borewell Type</string>
+    <string name="depth_label">Borewell Depth (m)</string>
+    <string name="installation_date_label">Installation Date</string>
+    <string name="calibration_date_label">Last Calibration Date</string>
+    <string name="save_changes">Save Changes</string>
+    <string name="terminate_link">TERMINATE LINK</string>
+
+    <!-- Borewell Types -->
+    <string name="type_domestic">Domestic</string>
+    <string name="type_agricultural">Agricultural</string>
+    <string name="type_industrial">Industrial</string>
+    <string name="type_commercial">Commercial</string>
+
+    <!-- Settings Strings -->
+    <string name="settings_subtitle">Manage your device preferences and security.</string>
+    <string name="appearance">APPEARANCE</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="alerts_config">ALERTS CONFIGURATION</string>
+    <string name="sound_alerts">Sound Alerts</string>
+    <string name="vibration_alerts">Vibration Alerts</string>
+    <string name="localization">LOCALIZATION</string>
+    <string name="system_language">System Language</string>
+    <string name="english_us">English (US)</string>
+    <string name="hindi">Hindi</string>
+    <string name="tamil">Tamil (தமிழ்)</string>
+    <string name="telugu">Telugu (తెలుగు)</string>
+    <string name="sign_out">SIGN OUT</string>
+
+    <!-- Data/Analytics -->
+    <string name="data_subtitle">Precision telemetry analysis for deep-aquifer stability.</string>
+    <string name="ph_analysis_title">pH Analysis vs. Time</string>
+    <string name="historical_breakdown">HISTORICAL BREAKDOWN</string>
+    <string name="parameter_label">Parameter</string>
+    <string name="timeframe_label">Timeframe</string>
+    <string name="analysis_title_formatted">%1$s Analysis (%2$s)</string>
+
+    <!-- AI Insights -->
+    <string name="ai_safety_score">AI Water Safety Score</string>
+    <string name="ai_analyzing">Analyzing patterns…</string>
+    <string name="ai_anomaly_detected">Anomaly detected in: %1$s</string>
+    <string name="ai_cleaning_recommended">High sensor noise detected. Cleaning recommended.</string>
+    <string name="ai_water_safe">Water is safe for use.</string>
+
+    <!-- Test/Manual Input -->
+    <string name="test_model">Test AI Model</string>
+    <string name="manual_input_title">Manual Sensor Testing</string>
+    <string name="process_test">Process Data</string>
+    <string name="ph_hint">pH (6.5 - 8.5)</string>
+    <string name="tds_hint">TDS (mg/L, Max 1000)</string>
+    <string name="turbidity_hint">Turbidity (NTU, Max 5.0)</string>
+    <string name="orp_hint">ORP (mV, Min 200)</string>
+    <string name="temp_hint">Temperature (°C, Max 40)</string>
+    <string name="metals_hint">Heavy Metals (mg/L)</string>
+    <string name="lead_hint">Lead (Pb) - Max 0.01</string>
+    <string name="arsenic_hint">Arsenic (As) - Max 0.01</string>
+    <string name="mercury_hint">Mercury (Hg) - Max 0.001</string>
+    <string name="copper_hint">Copper (Cu) - Max 2.0</string>
+    <string name="iron_hint">Iron (Fe) - Max 0.3</string>
+</resources>

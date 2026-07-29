@@ -1,0 +1,130 @@
+<resources>
+    <string name="app_name">बोरवेल सेंटिनल</string>
+
+    <!-- Dashboard Strings -->
+    <string name="system_online">● सिस्टम ऑनलाइन</string>
+    <string name="water_quality_summary">जल गुणवत्ता सारांश</string>
+    <string name="site_info_placeholder">स्थान: प्राथमिक कृषि बोरवेल #04</string>
+    <string name="safe_status">सुरक्षित</string>
+    <string name="low_risk">कम जोखिम</string>
+    <string name="high_risk">उच्च जोखिम</string>
+    <string name="who_compliant">WHO अनुपालन</string>
+    <string name="ph_label">हाइड्रोजन की क्षमता (PH)</string>
+    <string name="ph_optimal">इष्टतम</string>
+    <string name="ph_limit">WHO सीमा: 6.5 - 8.5</string>
+    <string name="stable_range">स्थिर रेंज</string>
+    <string name="turbidity_label">गंदलापन</string>
+    <string name="turbidity_limit">WHO सीमा: 5.0</string>
+    <string name="tds_label">टीडीएस</string>
+    <string name="tds_limit">WHO सीमा: 500</string>
+    <string name="orp_label">ओआरपी</string>
+    <string name="orp_limit">WHO सीमा: >200mV</string>
+    <string name="temperature_label">तापमान</string>
+    <string name="temperature_limit">सीमा: 40°C</string>
+    <string name="heavy_metals_analysis">भारी धातु ट्रेस विश्लेषण</string>
+    <string name="lead_label">लेड (PB)</string>
+    <string name="arsenic_label">आर्सेनिक (AS)</string>
+    <string name="mercury_label">मरकरी (HG)</string>
+    <string name="copper_label">कॉपर (CU)</string>
+    <string name="iron_label">आयरन (FE)</string>
+    <string name="pass_status">पास</string>
+    <string name="fail_status">फेल</string>
+    <string name="operator_info">ऑपरेटर: %1$s</string>
+    <string name="ntu_unit">%1$s NTU</string>
+    <string name="mgl_unit">%1$s mg/L</string>
+    <string name="mv_unit">%1$s mV</string>
+    <string name="temp_unit">%1$s°C</string>
+
+    <!-- Auth Strings -->
+    <string name="brand_name">बोरवेल सेंटिनल</string>
+    <string name="system_authentication">सिस्टम प्रमाणीकरण</string>
+    <string name="auth_subtitle">निगरानी तक पहुंचने के लिए सुरक्षित क्रेडेंशियल दर्ज करें।</string>
+    <string name="sign_in">साइन इन करें</string>
+    <string name="sign_up">साइन अप करें</string>
+    <string name="terminal_identity">टर्मिनल पहचान</string>
+    <string name="email_username_hint">ईमेल या उपयोगकर्ता नाम</string>
+    <string name="security_key">सुरक्षा कुंजी</string>
+    <string name="password_hint">••••••••</string>
+    <string name="access_system">सिस्टम एक्सेस करें</string>
+    <string name="auth_footer">केवल अधिकृत पहुंच।</string>
+    <string name="captcha_label">कैप्चा सत्यापन</string>
+    <string name="captcha_hint">ऊपर दिए गए अक्षर दर्ज करें</string>
+    <string name="refresh_captcha">कैप्चा रिफ्रेश करें</string>
+
+    <!-- Alerts Strings -->
+    <string name="alerts_subtitle">रीयल-टाइम सिस्टम टेलीमेट्री और महत्वपूर्ण लॉग</string>
+    <string name="critical_contamination">गंभीर संदूषण का पता चला</string>
+    <string name="tds_prefix">टीडीएस: </string>
+    <string name="motor_cut_off">मोटर कट ऑफ</string>
+    <string name="operational">परिचालन</string>
+    <string name="recalibration_complete">सिस्टम रीकैलिब्रेशन पूर्ण</string>
+    <string name="view_history">पूरा अलर्ट इतिहास देखें</string>
+    <string name="real_time_analysis">रीयल-टाइम पैरामीटर विश्लेषण</string>
+    <string name="critical_event_logs">महत्वपूर्ण घटना लॉग</string>
+    <string name="no_alerts_detected">कोई महत्वपूर्ण अलर्ट नहीं मिला।</string>
+
+    <!-- Alert Message Strings -->
+    <string name="alert_title_critical">गंभीर: असुरक्षित पानी!</string>
+    <string name="alert_title_warning">चेतावनी: जल गुणवत्ता समस्या</string>
+    <string name="alert_message_template">सुरक्षा स्कोर: 100 में से %1$d। %2$s</string>
+    <string name="recommendation_safe">पानी पीने के लिए सुरक्षित है। कोई समस्या नहीं पाई गई।</string>
+    <string name="recommendation_marginal">पानी आम तौर पर सुरक्षित है, लेकिन छोटी समस्याएं मिली हैं: %1$s। बुनियादी निस्पंदन पर विचार करें।</string>
+    <string name="recommendation_unsafe">पानी की गुणवत्ता सीमांत है। समस्याएँ मिलीं: %1$s। उबालना और उन्नत निस्पंदन (RO) की अत्यधिक सिफारिश की जाती है।</string>
+    <string name="recommendation_critical">गंभीर: पानी पीने के लिए असुरक्षित है। कई खतरे पाए गए: %1$s। तुरंत वैकल्पिक जल स्रोत खोजें।</string>
+
+    <!-- Profile Strings -->
+    <string name="operator_id">सिस्टम ऑपरेटर आईडी: %1$s</string>
+    <string name="identity_details">पहचान विवरण</string>
+    <string name="username_label">उपयोगकर्ता नाम</string>
+    <string name="email_label">ईमेल पता</string>
+    <string name="primary_contact_label">प्राथमिक संपर्क</string>
+    <string name="alternate_contact_label">वैकल्पिक संपर्क</string>
+    <string name="location_label">बोरवेल स्थान</string>
+    <string name="borewell_type_label">बोरवेल का प्रकार</string>
+    <string name="depth_label">बोरवेल गहराई (m)</string>
+    <string name="installation_date_label">स्थापना तिथि</string>
+    <string name="calibration_date_label">पिछली अंशांकन तिथि</string>
+    <string name="save_changes">परिवर्तन सहेजें</string>
+    <string name="terminate_link">लिंक समाप्त करें</string>
+
+    <!-- Borewell Types -->
+    <string name="type_domestic">घरेलू</string>
+    <string name="type_agricultural">कृषि</string>
+    <string name="type_industrial">औद्योगिक</string>
+    <string name="type_commercial">व्यावसायिक</string>
+
+    <!-- Settings Strings -->
+    <string name="settings_subtitle">अपनी डिवाइस प्राथमिकताएं और सुरक्षा प्रबंधित करें।</string>
+    <string name="appearance">दिखावट</string>
+    <string name="dark_mode">डार्क मोड</string>
+    <string name="alerts_config">अलर्ट कॉन्फ़िगरेशन</string>
+    <string name="sound_alerts">ध्वनि अलर्ट</string>
+    <string name="vibration_alerts">कंपन अलर्ट</string>
+    <string name="localization">स्थानीयकरण</string>
+    <string name="system_language">सिस्टम भाषा</string>
+    <string name="english_us">अंग्रेजी (US)</string>
+    <string name="hindi">हिंदी</string>
+    <string name="tamil">तमिल (தமிழ்)</string>
+    <string name="telugu">तेलुगु (తెలుగు)</string>
+    <string name="sign_out">साइन आउट</string>
+
+    <!-- Data/Analytics -->
+    <string name="data_subtitle">गहरे जलभृत स्थिरता के लिए सटीक टेलीमेट्री विश्लेषण।</string>
+    <string name="ph_analysis_title">pH विश्लेषण बनाम समय</string>
+    <string name="historical_breakdown">ऐतिहासिक विवरण</string>
+    <string name="parameter_label">पैरामीटर</string>
+    <string name="timeframe_label">समय सीमा</string>
+    <string name="analysis_title_formatted">%1$s विश्लेषण (%2$s)</string>
+
+    <!-- AI Insights -->
+    <string name="ai_safety_score">AI जल सुरक्षा स्कोर</string>
+    <string name="ai_analyzing">पैटर्न का विश्लेषण...</string>
+    <string name="ai_anomaly_detected">%1$s में विसंगति का पता चला</string>
+    <string name="ai_cleaning_recommended">उच्च सेंसर शोर का पता चला। सफाई की सिफारिश की गई।</string>
+    <string name="ai_water_safe">पानी उपयोग के लिए सुरक्षित है।</string>
+
+    <!-- Test/Manual Input -->
+    <string name="test_model">AI मॉडल का परीक्षण करें</string>
+    <string name="manual_input_title">मैनुअल सेंसर परीक्षण</string>
+    <string name="process_test">डेटा प्रोसेस करें</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core UI Palette from your image -->
+    <color name="primary_purple">#6750A4</color>
+    <color name="on_primary_purple">#FFFFFF</color>
+    <color name="bg_lavender">#F8F7FF</color>
+    <color name="card_white">#FFFFFF</color>
+
+    <!-- AI Water Safety Score Card Tone -->
+    <color name="ai_score_pink">#FFD8E4</color>
+    <color name="on_ai_pink">#31111D</color>
+
+    <!-- Material 3 Mandatory Support (Prevents startup crash) -->
+    <color name="surface_variant">#E7E0EB</color>
+    <color name="on_surface_variant">#49454F</color>
+    <color name="outline">#79747E</color>
+    <color name="surface_container_high">#ECE6F0</color>
+    <color name="surface_container_low">#F8F7FF</color>
+    <color name="surface_container_lowest">#FFFFFF</color>
+
+    <!-- Status & Alerts -->
+    <color name="safe_purple">#6750A4</color>
+    <color name="error_red">#B3261E</color>
+    <color name="tertiary">#7D5260</color>
+    <color name="tertiary_container">#FFD8E4</color>
+    <color name="on_tertiary_container">#31111D</color>
+
+    <color name="black">#1C1B1F</color>
+    <color name="white">#FFFFFF</color>
+</resources>

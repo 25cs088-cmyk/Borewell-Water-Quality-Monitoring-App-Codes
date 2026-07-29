@@ -1,0 +1,130 @@
+<resources>
+    <string name="app_name">బోరుబావి సెంట్రల్</string>
+
+    <!-- Dashboard Strings -->
+    <string name="system_online">● సిస్టమ్ ఆన్‌లైన్</string>
+    <string name="water_quality_summary">నీటి నాణ్యత సారాంశం</string>
+    <string name="site_info_placeholder">ప్రాంతం: ప్రాథమిక వ్యవసాయ బోరుబావి #04</string>
+    <string name="safe_status">సురక్షితం</string>
+    <string name="low_risk">తక్కువ ప్రమాదం</string>
+    <string name="high_risk">ఎక్కువ ప్రమాదం</string>
+    <string name="who_compliant">WHO ప్రమాణాల ప్రకారం</string>
+    <string name="ph_label">హైడ్రోజన్ పొటెన్షియల్ (PH)</string>
+    <string name="ph_optimal">సరైనది</string>
+    <string name="ph_limit">WHO పరిమితి: 6.5 - 8.5</string>
+    <string name="stable_range">స్థిరమైన పరిధి</string>
+    <string name="turbidity_label">కలకలం</string>
+    <string name="turbidity_limit">WHO పరిమితి: 5.0</string>
+    <string name="tds_label">TDS</string>
+    <string name="tds_limit">WHO పరిమితి: 500</string>
+    <string name="orp_label">ORP</string>
+    <string name="orp_limit">WHO పరిమితి: >200mV</string>
+    <string name="temperature_label">ఉష్ణోగ్రత</string>
+    <string name="temperature_limit">పరిమితి: 40°C</string>
+    <string name="heavy_metals_analysis">ఖనిజాల విశ్లేషణ</string>
+    <string name="lead_label">సీసం (PB)</string>
+    <string name="arsenic_label">ఆర్సెనిక్ (AS)</string>
+    <string name="mercury_label">పాదరసం (HG)</string>
+    <string name="copper_label">రాగి (CU)</string>
+    <string name="iron_label">ఇనుము (FE)</string>
+    <string name="pass_status">సరిపోయింది</string>
+    <string name="fail_status">విఫలమైంది</string>
+    <string name="operator_info">నిర్వాహకుడు: %1$s</string>
+    <string name="ntu_unit">%1$s NTU</string>
+    <string name="mgl_unit">%1$s mg/L</string>
+    <string name="mv_unit">%1$s mV</string>
+    <string name="temp_unit">%1$s°C</string>
+
+    <!-- Auth Strings -->
+    <string name="brand_name">బోరుబావి సెంట్రల్</string>
+    <string name="system_authentication">సిస్టమ్ ప్రామాణీకరణ</string>
+    <string name="auth_subtitle">కనుగోలు చేయడానికి సురక్షిత ఆధారాలను నమోదు చేయండి.</string>
+    <string name="sign_in">సైన్ ఇన్</string>
+    <string name="sign_up">సైన్ అప్</string>
+    <string name="terminal_identity">టెర్మినల్ గుర్తింపు</string>
+    <string name="email_username_hint">ఈమెయిల్ లేదా వినియోగదారు పేరు</string>
+    <string name="security_key">భద్రతా కీ</string>
+    <string name="password_hint">••••••••</string>
+    <string name="access_system">సిస్టమ్‌లోకి వెళ్ళండి</string>
+    <string name="auth_footer">అధికారిక యాక్సెస్ మాత్రమే.</string>
+    <string name="captcha_label">CAPTCHA వెరిఫికేషన్</string>
+    <string name="captcha_hint">పైన ఉన్న అక్షరాలను నమోదు చేయండి</string>
+    <string name="refresh_captcha">రిఫ్రెష్ చేయండి</string>
+
+    <!-- Alerts Strings -->
+    <string name="alerts_subtitle">రియల్ టైమ్ డేటా మరియు ముఖ్యమైన లాగ్‌లు</string>
+    <string name="critical_contamination">తీవ్రమైన కాలుష్యం కనుగొనబడింది</string>
+    <string name="tds_prefix">TDS: </string>
+    <string name="motor_cut_off">మోటార్ నిలిపివేత</string>
+    <string name="operational">పనిచేస్తోంది</string>
+    <string name="recalibration_complete">సిస్టమ్ రీకాలిబ్రేషన్ పూర్తయింది</string>
+    <string name="view_history">పూర్తి అలర్ట్ చరిత్రను చూడండి</string>
+    <string name="real_time_analysis">రియల్ టైమ్ విశ్లేషణ</string>
+    <string name="critical_event_logs">ముఖ్యమైన సంఘటనలు</string>
+    <string name="no_alerts_detected">ఎలాంటి హెచ్చరికలు లేవు.</string>
+
+    <!-- Alert Message Strings -->
+    <string name="alert_title_critical">తీవ్రమైనది: అపాయకరమైన నీరు!</string>
+    <string name="alert_title_warning">హెచ్చరిక: నీటి నాణ్యత సమస్య</string>
+    <string name="alert_message_template">భద్రతా స్కోరు: 100 కి %1$d. %2$s</string>
+    <string name="recommendation_safe">నీరు తాగడానికి సురక్షితం. ఎటువంటి సమస్యలు కనుగొనబడలేదు.</string>
+    <string name="recommendation_marginal">నీరు సాధారణంగా సురక్షితం, కానీ కొన్ని చిన్న సమస్యలు ఉన్నాయి: %1$s. వడపోతను ఉపయోగించండి.</string>
+    <string name="recommendation_unsafe">నీటి నాణ్యత సంతృప్తికరంగా లేదు. సమస్యలు: %1$s. నీటిని మరిగించడం మరియు అధునాతన వడపోత (RO) సిఫార్సు చేయబడింది.</string>
+    <string name="recommendation_critical">తీవ్రమైనది: నీరు తాగడానికి సురక్షితం కాదు. అనేక ప్రమాదాలు ఉన్నాయి: %1$s. ప్రత్యామ్నాయ నీటి వనరును వెతకండి.</string>
+
+    <!-- Profile Strings -->
+    <string name="operator_id">నిర్వాహకుడు ID: %1$s</string>
+    <string name="identity_details">గుర్తింపు వివరాలు</string>
+    <string name="username_label">వినియోగదారు పేరు</string>
+    <string name="email_label">ఈమెయిల్ చిరునామా</string>
+    <string name="primary_contact_label">ప్రధాన సంప్రదింపు సంఖ్య</string>
+    <string name="alternate_contact_label">ప్రత్యామ్నాయ సంప్రదింపు సంఖ్య</string>
+    <string name="location_label">బోరుబావి ప్రాంతం</string>
+    <string name="borewell_type_label">బోరుబావి రకం</string>
+    <string name="depth_label">బోరుబావి లోతు (మీటర్లు)</string>
+    <string name="installation_date_label">స్థాపన తేదీ</string>
+    <string name="calibration_date_label">చివరి అమరిక తేదీ</string>
+    <string name="save_changes">మార్పులను సేవ్ చేయండి</string>
+    <string name="terminate_link">లింక్ నిలిపివేయండి</string>
+
+    <!-- Borewell Types -->
+    <string name="type_domestic">ఇంటి అవసరాలకు</string>
+    <string name="type_agricultural">వ్యవసాయం</string>
+    <string name="type_industrial">పరిశ్రమలు</string>
+    <string name="type_commercial">వాణిజ్యం</string>
+
+    <!-- Settings Strings -->
+    <string name="settings_subtitle">మీ ప్రాధాన్యతలను నిర్వహించండి.</string>
+    <string name="appearance">రూపం</string>
+    <string name="dark_mode">డార్క్ మోడ్</string>
+    <string name="alerts_config">హెచ్చరికల కాన్ఫిగరేషన్</string>
+    <string name="sound_alerts">శబ్దం హెచ్చరికలు</string>
+    <string name="vibration_alerts">వైబ్రేషన్ హెచ్చరికలు</string>
+    <string name="localization">స్థానికీకరణ</string>
+    <string name="system_language">సిస్టమ్ భాష</string>
+    <string name="english_us">ఇంగ్లీష్ (English)</string>
+    <string name="hindi">హిందీ (Hindi)</string>
+    <string name="tamil">తమిళం (Tamil)</string>
+    <string name="telugu">తెలుగు</string>
+    <string name="sign_out">లాగ్ అవుట్</string>
+
+    <!-- Data/Analytics -->
+    <string name="data_subtitle">ఖచ్చితమైన విశ్లేషణ.</string>
+    <string name="ph_analysis_title">PH విశ్లేషణ</string>
+    <string name="historical_breakdown">చారిత్రక వివరాలు</string>
+    <string name="parameter_label">పరామితి</string>
+    <string name="timeframe_label">సమయ పరిమితి</string>
+    <string name="analysis_title_formatted">%1$s విశ్లేషణ (%2$s)</string>
+
+    <!-- AI Insights -->
+    <string name="ai_safety_score">AI నీటి భద్రతా స్కోరు</string>
+    <string name="ai_analyzing">నమూనాలను విశ్లేషిస్తోంది…</string>
+    <string name="ai_anomaly_detected">మార్పు కనుగొనబడింది: %1$s</string>
+    <string name="ai_cleaning_recommended">సెన్సార్ శుభ్రపరచడం సిఫార్సు చేయబడింది.</string>
+    <string name="ai_water_safe">నీరు సురక్షితంగా ఉంది.</string>
+
+    <!-- Test/Manual Input -->
+    <string name="test_model">AI నమూనాను పరీక్షించండి</string>
+    <string name="manual_input_title">మాన్యువల్ సెన్సార్ పరీక్ష</string>
+    <string name="process_test">డేటాను ప్రాసెస్ చేయండి</string>
+</resources>

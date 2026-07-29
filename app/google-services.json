@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "101181627762",
+    "firebase_url": "https://borewellwaterqualityapp-default-rtdb.firebaseio.com",
+    "project_id": "borewellwaterqualityapp",
+    "storage_bucket": "borewellwaterqualityapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:101181627762:android:c7dd16a3c65dc9897ad1eb",
+        "android_client_info": {
+          "package_name": "com.example.borewellwaterqualityapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "101181627762-fbpc6vsedvv2qfvj8pfjif9upbuent0r.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDsE__lVgFmjVUE4PJzD7OwwQgpbnAI-Yg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "101181627762-fbpc6vsedvv2qfvj8pfjif9upbuent0r.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

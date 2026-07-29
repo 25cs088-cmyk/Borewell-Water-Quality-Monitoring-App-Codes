@@ -1,0 +1,33 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.BorewellWaterQualityApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Core Colors -->
+        <item name="colorPrimary">@color/primary_purple</item>
+        <item name="colorOnPrimary">@color/on_primary_purple</item>
+        <item name="android:windowBackground">@color/bg_lavender</item>
+        <item name="colorSurface">@color/card_white</item>
+        <item name="colorOnSurface">@color/black</item>
+
+        <!-- AI Score Tones -->
+        <item name="colorTertiaryContainer">@color/tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/on_tertiary_container</item>
+
+        <!-- Mandatory Material 3 Attributes -->
+        <item name="colorSurfaceVariant">@color/surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/on_surface_variant</item>
+        <item name="colorOutline">@color/outline</item>
+        <item name="colorOutlineVariant">@color/outline</item>
+
+        <!-- Container Tones -->
+        <item name="colorSurfaceContainer">@color/surface_variant</item>
+        <item name="colorSurfaceContainerLow">@color/surface_container_low</item>
+        <item name="colorSurfaceContainerLowest">@color/surface_container_lowest</item>
+        <item name="colorSurfaceContainerHigh">@color/surface_container_high</item>
+        <item name="colorSurfaceContainerHighest">@color/white</item>
+
+        <!-- Error Colors -->
+        <item name="colorError">@color/error_red</item>
+        <item name="colorOnError">@color/white</item>
+    </style>
+
+    <style name="Theme.BorewellWaterQualityApp" parent="Base.Theme.BorewellWaterQualityApp" />
+</resources>
